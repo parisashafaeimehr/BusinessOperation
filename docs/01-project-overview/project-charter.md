@@ -46,7 +46,7 @@ Develop an integrated Business Intelligence solution for monitoring business ope
 - قواعد کسب‌وکار و تعاریف شاخص های عملکرد کلیدی
 - <div dir="rtl" align="right">
 
-# ۱. نمای کلی پروژه
+# نمای کلی پروژه
 
 ## هدف
 ارائه تصویر یکپارچه از **فروش، تامین، تولید، انبار و مشتریان** برای تصمیم‌گیری مدیران، و مقایسه عملکرد با بودجه و سال قبل.
