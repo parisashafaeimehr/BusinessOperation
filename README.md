@@ -1,5 +1,3 @@
-# BusinessOperation
-
 # Business Operation Dashboard
 
 ## Project Overview
